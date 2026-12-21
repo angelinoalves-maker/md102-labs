@@ -35,6 +35,7 @@ Plano de preparação para **MD-102: Managing and Securing Microsoft 365 Endpoin
 5. [Simulados, revisão e critérios de prontidão](docs/05-avaliacao.md)
 6. [Laboratório, licenciamento e segurança](docs/06-ambiente.md)
 7. [Diário de progresso](progresso/README.md)
+8. [Banco de questões autorais — sessão 001, Q01–Q15](questoes/sessao-001-q01-q15.md)
 
 ## Fontes oficiais
 - [Guia MD-102 (PT-BR)](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/md-102)
