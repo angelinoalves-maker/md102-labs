@@ -25,3 +25,9 @@ Copie o modelo abaixo para registros individuais com datas, sem expor dados priv
 | Proteção | — | — | 0 | a definir |
 | Aplicativos | — | — | 0 | a definir |
 | Otimização | — | — | 0 | a definir |
+
+## Sessão de perguntas autorais — 21/12/2026
+- **Quantidade apresentada:** 15; **respondidas:** 14; **certas:** 8; **erradas:** 6; **pendente:** Q15.
+- **Registro detalhado:** [questões e correções](../questoes/sessao-001-q01-q15.md).
+- **Prioridades de revisão:** MAM vs MDM; Windows Update Rings; Conditional Access vs Security Baselines; responsabilidade de Compliance, Baselines e App Protection; risco de dispositivo versus risco do usuário.
+- **Observação:** treino assistido, não simulado cronometrado e não representa nota estimada do exame. Q12/Q14/Q15 requerem revisão técnica.
