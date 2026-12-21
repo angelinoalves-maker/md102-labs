@@ -5,6 +5,8 @@
 ## Domínio 1 — Preparar infraestrutura para dispositivos
 
 Referências Microsoft Learn para revisão:
+- https://learn.microsoft.com/intune/device-enrollment/guide
+- https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/scope-tags
 - https://learn.microsoft.com/en-us/entra/identity/devices/overview
 - https://learn.microsoft.com/en-us/intune/intune-service/
 - https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview
@@ -106,9 +108,10 @@ Papéis apropriados e escopo limitam administração Windows 365.
 
 Report-only precede análise de impacto; piloto real valida e expansão só ocorre após aceite.
 
-### Q036 — C
+### Q036 — B
 
-Report-only permite analisar impacto sem impor os controles; contas de emergência precisam de tratamento seguro.
+A ação de marcar dispositivo não conforme pode ser programada; o prazo de carência permite correção antes da mudança de estado. Avalie os efeitos de segurança e demais políticas aplicáveis.
+
 
 ### Q037 — D
 
@@ -250,7 +253,8 @@ Retire remove gestão e dados corporativos suportados; wipe pode remover dados p
 
 ### Q066 — A
 
-Sync solicita comunicação e atualização de políticas; depende de conectividade e check-in.
+Sync solicita atualização de políticas; as ações remotas em massa reduzem trabalho repetitivo quando a plataforma e a ação são suportadas. A execução depende de conectividade e processamento pelo cliente.
+
 
 ### Q067 — A e E
 
@@ -354,6 +358,7 @@ A ação de atualização de inteligência do Defender atualiza definições qua
 ## Domínio 4 — Gerenciar e proteger aplicativos
 
 Referências Microsoft Learn para revisão:
+- https://learn.microsoft.com/en-us/intune/app-management/protection/configure-quiet-time
 - https://learn.microsoft.com/en-us/troubleshoot/mem/intune/app-management/develop-deliver-working-win32-app-via-intune
 - https://learn.microsoft.com/en-us/mem/intune/apps/apps-win32-supersedence
 - https://learn.microsoft.com/intune/device-security/conditional-access-integration/app-based-policies
@@ -432,9 +437,10 @@ Relatórios de implantação e logs mostram falhas, aplicabilidade e detecção.
 
 MAM diferencia regras de proteção de dados e requisitos de acesso do aplicativo.
 
-### Q100 — A
+### Q100 — B e D
 
-CA exige a proteção aplicada em apps e plataformas suportados; não substitui política MAM.
+A política MAM deve ser atribuída aos apps e usuários suportados; Conditional Access exige que ela esteja aplicada. Registro Entra por broker de autenticação pode ser necessário, mas não é enrollment MDM. App configuration isolada não impõe estas proteções.
+
 
 ### Q101 — D
 
@@ -447,6 +453,8 @@ Selective wipe remove dados corporativos de apps suportados quando recebem a sol
 ## Domínio 5 — Otimizar operações
 
 Referências Microsoft Learn para revisão:
+- https://learn.microsoft.com/en-us/intune/device-security/compliance/custom-settings
+- https://learn.microsoft.com/en-us/intune/device-management/tools/deploy-remediations
 - https://learn.microsoft.com/en-us/graph/overview
 - https://learn.microsoft.com/en-us/graph/paging
 - https://learn.microsoft.com/en-us/graph/throttling
