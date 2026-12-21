@@ -29,3 +29,9 @@
 
 ## Decisão de agendamento
 Somente agendar após conferir versão do exame, requisitos de identificação, idioma, modalidade e valores vigentes, além de verificar disponibilidade de tempo para revisões adicionais. **O curso de 19 horas não substitui comprovação de habilidade.**
+
+## Sessão prática registrada em 21/12/2026
+- [Questões 01–15: enunciados, alternativas, gabaritos, justificativas e respostas](../questoes/sessao-001-q01-q15.md).
+- **14 respondidas, 8 corretas, 6 incorretas, 1 pendente** (Q15). Proporção meramente diagnóstica: 57,1% das respondidas.
+- Erros: Q04 (MAM/MDM); Q05 (Update Rings); Q06 (Conditional Access); Q12 (risco e políticas); Q13 (associação entre funções); Q14 (compliance e controle de acesso).
+- Atenção: Q12, Q14 e Q15 têm limitações técnicas documentadas; não usar sem reformulação em simulados classificatórios. Nenhuma projeção de pontuação oficial deve ser feita com base nessa amostra.
