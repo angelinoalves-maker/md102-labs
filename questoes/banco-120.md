@@ -233,12 +233,13 @@ A TI quer aplicar Conditional Access para exigir conformidade em produção, sem
 
 ### Q036 — Resposta única
 
-Antes de ativar uma nova política de Conditional Access que exige dispositivo conforme, qual teste minimiza bloqueios inesperados?
+Uma política de conformidade marca imediatamente como não conforme um dispositivo após falha em requisito de senha. A TI quer oferecer 24 horas para correção antes de declarar não conformidade, mantendo o restante da política. Qual ajuste?
 
-- **A)** Excluir todos os dispositivos não conformes permanentemente
-- **B)** Ativar para todos imediatamente
-- **C)** Modo report-only e análise de sign-in logs com contas de emergência excluídas adequadamente
-- **D)** Remover as políticas de compliance
+- **A)** Alterar a configuração de frequência do Windows Update
+- **B)** Definir o agendamento da ação Mark device noncompliant em Actions for noncompliance
+- **C)** Excluir todos os usuários de Conditional Access
+- **D)** Alterar o tipo de ingresso do dispositivo
+
 
 ### Q037 — Resposta única
 
@@ -537,12 +538,13 @@ Um usuário BYOD inscrito deixa a empresa. A TI pretende remover dados e configu
 
 ### Q066 — Resposta única
 
-Um notebook recebeu perfil atualizado no portal, mas ainda não fez check-in. Qual ação remota solicitar primeiro?
+A TI acabou de atribuir um perfil para 30 notebooks Windows compatíveis e online. Precisa solicitar check-in sem apagar ou reiniciar os dispositivos, com menor esforço administrativo. Qual ação?
 
-- **A)** Sync
-- **B)** Rotate local admin password
-- **C)** Delete
-- **D)** Wipe
+- **A)** Executar Sync como ação remota em massa nos dispositivos selecionados
+- **B)** Wipe em massa
+- **C)** Restart de cada dispositivo
+- **D)** Excluir os dispositivos do Intune
+
 
 ### Q067 — Múltipla seleção
 
@@ -919,7 +921,7 @@ Um aplicativo está atribuído como Required, mas apenas 30% instalaram. Qual in
 
 ### Q099 — Múltipla seleção
 
-Outlook em BYOD Android deve aceitar somente transferência de dados para outros apps gerenciados e exigir PIN do app. Quais dois controles?
+Caso Horizonte (Q099–Q102): a empresa permite celulares Android pessoais sem inscrição MDM, com licenças e apps compatíveis. Outlook deve aceitar somente transferência de dados para outros apps gerenciados e exigir PIN do app. Quais dois controles?
 
 Selecione 2 alternativas.
 
@@ -929,18 +931,20 @@ Selecione 2 alternativas.
 - **D)** App protection access requirements (PIN)
 - **E)** Update Ring
 
-### Q100 — Resposta única
+### Q100 — Múltipla seleção
 
-Usuários móveis precisam acessar Exchange Online apenas por apps compatíveis que tenham política de proteção aplicada. Qual combinação?
+No caso Horizonte, usuários móveis precisam acessar Exchange Online apenas por aplicativos compatíveis com política de proteção efetivamente aplicada. Selecione duas configurações complementares.
 
-- **A)** App protection policy e Conditional Access com Require app protection policy
-- **B)** Security baseline e feature updates
-- **C)** App configuration sem controle de acesso
-- **D)** Compliance policy Windows apenas
+- **A)** Política de conformidade Windows com BitLocker
+- **B)** Conditional Access com Require app protection policy para plataformas e recursos-alvo
+- **C)** App configuration para endereço de e-mail, isoladamente
+- **D)** App protection policy atribuída aos usuários e apps compatíveis
+- **E)** Feature Update policy
+
 
 ### Q101 — Resposta única
 
-Outlook móvel gerenciado deve iniciar com configurações corporativas predefinidas, sem necessariamente impedir cópia de dados. Qual política?
+No caso Horizonte, Outlook móvel gerenciado deve iniciar com configurações corporativas predefinidas, sem necessariamente impedir cópia de dados. Qual política?
 
 - **A)** Security baseline
 - **B)** Windows Autopilot
@@ -949,7 +953,7 @@ Outlook móvel gerenciado deve iniciar com configurações corporativas predefin
 
 ### Q102 — Resposta única
 
-Um empregado com celular pessoal não inscrito perdeu acesso e precisa ter dados corporativos de apps gerenciados removidos sem apagar fotos pessoais. Qual ação?
+No caso Horizonte, um empregado com celular pessoal não inscrito saiu da empresa e precisa ter dados corporativos de apps gerenciados removidos sem apagar fotos pessoais. Qual ação?
 
 - **A)** Windows Autopilot Reset
 - **B)** Rotate BitLocker key
