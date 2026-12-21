@@ -35,7 +35,9 @@ Plano de preparação para **MD-102: Managing and Securing Microsoft 365 Endpoin
 5. [Simulados, revisão e critérios de prontidão](docs/05-avaliacao.md)
 6. [Laboratório, licenciamento e segurança](docs/06-ambiente.md)
 7. [Diário de progresso](progresso/README.md)
-8. [Banco de questões autorais — sessão 001, Q01–Q15](questoes/sessao-001-q01-q15.md)
+8. [Banco atualizado — 120 questões autorais sem respostas](questoes/banco-120.md)
+9. [Gabarito comentado — 120 questões e referências Microsoft Learn](questoes/gabarito-120.md)
+10. [Histórico original da sessão 001, Q01–Q15](questoes/sessao-001-q01-q15.md)
 
 ## Fontes oficiais
 - [Guia MD-102 (PT-BR)](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/md-102)
@@ -45,3 +47,18 @@ Plano de preparação para **MD-102: Managing and Securing Microsoft 365 Endpoin
 
 ## Prontidão
 Meta **interna** antes de considerar agendamento: dois simulados diferentes com ≥85%, nenhum domínio abaixo de 75%, e capacidade de executar ou explicar com precisão os cenários principais. Não se trata de nota mínima oficial. Registrar os laboratórios efetivamente executados separadamente daqueles apenas simulados.
+
+## Banco autoral MD-102 — edição 1.0 (21/12/2026)
+
+120 itens únicos: 15 revisados a partir da sessão anterior e 105 inéditos em português, sem dumps. Enunciados e gabarito separados; o histórico anterior foi preservado. As alterações de precisão (especialmente Q004, Q006, Q008, Q010, Q012, Q014, Q015) não modificam resultados históricos. Q015 segue pendente no diário.
+
+| Domínio | Edital | Questões | Proporção |
+|---|---:|---:|---:|
+| Infraestrutura | 20–25% | 27 | 22,5% |
+| Gestão e manutenção | 25–30% | 33 | 27,5% |
+| Proteção | 15–20% | 21 | 17,5% |
+| Aplicativos | 15–20% | 21 | 17,5% |
+| Otimização | 10–15% | 18 | 15% |
+| **Total** | | **120** | **100%** |
+
+Formato: 98 de escolha única, 15 de seleção múltipla, 3 associações, 4 ordenações, incluindo os casos Aurora e Horizonte (7 questões já contabilizadas). A meta de 120 é didática, não uma declaração do número exato de itens do exame. Use os gabaritos após responder e as referências para prática. Revisão editorial de conceitos e ambiguidade, sem testes em tenant real ou revisão independente. A versão oficial em português pode seguir cronograma diferente da inglesa; conferir o guia antes da prova.
